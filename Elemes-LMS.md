@@ -2,6 +2,8 @@ Live app Elemes: [https://elemes.hilmo.dev/](https://elemes.hilmo.dev/)
 
 # How to Use Delok with Elemes
 
+yotube video: [https://youtu.be/lNbARwGzzmo](https://youtu.be/lNbARwGzzmo)
+
 1. Create an account at [https://elemes.hilmo.dev/](https://elemes.hilmo.dev/).
 2. Complete any available exam.
 3. Go to [https://delok.hilmo.dev/](https://delok.hilmo.dev/).
